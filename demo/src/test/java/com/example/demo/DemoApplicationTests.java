@@ -9,8 +9,5 @@ class DemoApplicationTests {
 	@Test
 	void contextLoads() {
 	}
-	@Test
-	String HomeController(){
-		return "SHOULD BE HELLO";
-	}
+
 }
